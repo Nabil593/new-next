@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 800,
+      "category": "Electronics",
+      "stock": 25,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 2500,
+      "category": "Electronics",
+      "stock": 15,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Headphones",
+      "price": 1800,
+      "category": "Electronics",
+      "stock": 20,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 4,
+      "name": "Smart Watch",
+      "price": 3200,
+      "category": "Gadgets",
+      "stock": 10,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 5,
+      "name": "Laptop Stand",
+      "price": 1200,
+      "category": "Accessories",
+      "stock": 30,
+      "image": "https://via.placeholder.com/150"
+    }
+  ]
+}
